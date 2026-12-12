@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CMP-27 — حالة الخطأ
+  قاعدة: لا نص تقني خام للمستخدم — الرمز اختياري ومخفي افتراضياً.
+  ViewBinding: ViewStateErrorBinding
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/stateErrorRoot"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/space_6">
+
+    <ImageView
+        android:id="@+id/ivStateErrorIcon"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:contentDescription="@string/cd_state_icon"
+        android:src="@drawable/ic_error"
+        android:tint="@color/amar_error" />
+
+    <TextView
+        android:id="@+id/tvStateErrorTitle"
+        style="@style/TextAppearance.Amar.SectionTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:gravity="center"
+        android:text="@string/state_error_title" />
+
+    <TextView
+        android:id="@+id/tvStateErrorMessage"
+        style="@style/TextAppearance.Amar.BodySecondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_2"
+        android:gravity="center"
+        android:text="@string/state_error_message" />
+
+    <TextView
+        android:id="@+id/tvStateErrorCode"
+        style="@style/TextAppearance.Amar.Caption"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_2"
+        android:visibility="gone"
+        tools:text="E-1042"
+        tools:visibility="visible" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStateErrorRetry"
+        style="@style/Widget.Amar.Button.Secondary"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/touch_target_min"
+        android:layout_marginTop="@dimen/space_4"
+        android:text="@string/action_retry" />
+
+</LinearLayout>

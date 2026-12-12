@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- مقدمة أيقونة التطبيق — قبة خبز ذهبية على خلفية الهوية -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#D49B45"
+        android:pathData="M32,66 L32,56 A22,22 0 0 1 76,56 L76,66 Z" />
+    <path
+        android:fillColor="#F8F6F2"
+        android:pathData="M27,68 H81 V74 H27 Z" />
+    <path
+        android:fillColor="#D49B45"
+        android:pathData="M50,40 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>

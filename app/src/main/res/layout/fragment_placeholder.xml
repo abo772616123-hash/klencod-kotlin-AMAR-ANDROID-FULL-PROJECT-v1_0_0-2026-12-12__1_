@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  شاشة مؤقتة لمسار غير معتمد — ليست تصميماً نهائياً
+  ViewBinding: FragmentPlaceholderBinding
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/placeholderRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl"
+    android:background="@color/amar_background"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/placeholderAppBar"
+        layout="@layout/view_app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/app_bar_height" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <include
+            android:id="@+id/placeholderEmpty"
+            layout="@layout/view_state_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/tvPlaceholderScreenId"
+        style="@style/TextAppearance.Amar.Caption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="@dimen/space_4"
+        tools:text="SCR-DASH-01" />
+
+</LinearLayout>

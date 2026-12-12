@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ===========================================================================
+   أنماط المكوّنات المشتركة — AMAR-COMPONENTS-CATALOG v1.0.0
+   كل شاشة تستخدم هذه الأنماط. يُمنع تعريف نمط محلي مكرر.
+  ===========================================================================
+-->
+<resources>
+
+    <!-- ================= النصوص ================= -->
+
+    <style name="TextAppearance.Amar.AppBarTitle" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textSize">@dimen/text_title</item>
+        <item name="android:textColor">@color/amar_text_on_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="TextAppearance.Amar.AppBarSubtitle" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">#CCFFFFFF</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <style name="TextAppearance.Amar.SectionTitle" parent="TextAppearance.MaterialComponents.Subtitle2">
+        <item name="android:textSize">@dimen/text_body_large</item>
+        <item name="android:textColor">@color/amar_text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Amar.Body" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textColor">@color/amar_text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Amar.BodySecondary" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textSize">@dimen/text_body_small</item>
+        <item name="android:textColor">@color/amar_text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.Amar.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textSize">@dimen/text_caption</item>
+        <item name="android:textColor">@color/amar_text_secondary</item>
+    </style>
+
+    <!-- ================= الأزرار ================= -->
+
+    <!-- الزر الرئيسي: ممتلئ — زر واحد فقط في كل شاشة -->
+    <style name="Widget.Amar.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:layout_height">@dimen/touch_target_min</item>
+        <item name="backgroundTint">@color/amar_primary</item>
+        <item name="android:textColor">@color/amar_text_on_primary</item>
+        <item name="android:textSize">@dimen/text_body_large</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">@dimen/input_corner_radius</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- الزر الثانوي: محدّد -->
+    <style name="Widget.Amar.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:layout_height">@dimen/touch_target_min</item>
+        <item name="strokeColor">@color/amar_primary</item>
+        <item name="android:textColor">@color/amar_primary</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="cornerRadius">@dimen/input_corner_radius</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+
+    <!-- زر نصي -->
+    <style name="Widget.Amar.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_height">@dimen/touch_target_min</item>
+        <item name="android:textColor">@color/amar_primary</item>
+        <item name="android:textSize">@dimen/text_body</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- أيقونة إجراء -->
+    <style name="Widget.Amar.ImageButton" parent="Widget.AppCompat.ImageButton">
+        <item name="android:layout_width">@dimen/touch_target_min</item>
+        <item name="android:layout_height">@dimen/touch_target_min</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:tint">@color/amar_text_on_primary</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+    <!-- ================= الحقول ================= -->
+
+    <style name="Widget.Amar.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusTopEnd">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusBottomStart">@dimen/input_corner_radius</item>
+        <item name="boxCornerRadiusBottomEnd">@dimen/input_corner_radius</item>
+        <item name="boxStrokeColor">@color/amar_primary</item>
+        <item name="hintTextColor">@color/amar_text_secondary</item>
+        <item name="android:textColorHint">@color/amar_text_hint</item>
+    </style>
+
+    <!-- ================= البطاقات ================= -->
+
+    <style name="Widget.Amar.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">@dimen/card_corner_radius</item>
+        <item name="cardElevation">@dimen/card_elevation</item>
+        <item name="cardBackgroundColor">@color/amar_surface</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.Amar.Card.Notice" parent="Widget.Amar.Card">
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/amar_secondary</item>
+        <item name="cardBackgroundColor">#FFF6E9</item>
+    </style>
+
+    <!-- ================= شارات ================= -->
+
+    <style name="Widget.Amar.Badge" parent="">
+        <item name="android:background">@drawable/bg_badge</item>
+        <item name="android:paddingStart">@dimen/space_1</item>
+        <item name="android:paddingEnd">@dimen/space_1</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/amar_text_primary</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">@dimen/badge_height</item>
+    </style>
+
+    <!-- ================= فواصل ================= -->
+
+    <style name="Widget.Amar.Divider">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/divider_height</item>
+        <item name="android:background">@color/amar_divider</item>
+    </style>
+
+</resources>

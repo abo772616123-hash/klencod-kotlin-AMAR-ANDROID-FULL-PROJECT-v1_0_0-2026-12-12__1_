@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ===========================================================================
+   نصوص التطبيق — العربية هي اللغة الافتراضية الوحيدة في هذه المرحلة.
+   الأرقام تُعرض لاتينية (0-9) دائماً — انظر utils/Digits.kt
+   كل نص في التطبيق يجب أن يُعرّف هنا. لا نص مباشر في ملفات XML أو Kotlin.
+  ===========================================================================
+-->
+<resources>
+
+    <!-- ===== عام ===== -->
+    <string name="app_name">مخابز وحلويات العامر</string>
+    <string name="app_name_short">العامر</string>
+    <string name="app_version_label">الإصدار</string>
+
+    <!-- ===== التنقل ===== -->
+    <string name="nav_back">رجوع</string>
+    <string name="nav_more">المزيد</string>
+    <string name="nav_close">إغلاق</string>
+    <string name="nav_refresh">تحديث</string>
+
+    <!-- ===== أزرار موحدة ===== -->
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_understand">فهمت</string>
+    <string name="action_search">بحث</string>
+    <string name="action_clear">مسح</string>
+
+    <!-- ===== حالات موحدة ===== -->
+    <string name="state_loading">جارٍ التحميل…</string>
+    <string name="state_empty_title">لا يوجد شيء هنا</string>
+    <string name="state_empty_message">لم تُضف بيانات بعد.</string>
+    <string name="state_error_title">حدث خطأ</string>
+    <string name="state_error_message">تعذّر إكمال العملية. حاول مرة أخرى.</string>
+    <string name="state_error_code_label">الرمز</string>
+
+    <!-- ===== حقول موحدة ===== -->
+    <string name="hint_search">ابحث…</string>
+    <string name="required_marker">مطلوب</string>
+
+    <!-- ===== الهيكل التقني المؤقت ===== -->
+    <string name="shell_title">حالة تجهيز المشروع</string>
+    <string name="shell_notice_title">هيكل تقني أولي</string>
+    <string name="shell_notice_body">هذا المشروع يحتوي على البنية التقنية فقط: إعدادات البناء والهوية البصرية والمكوّنات المشتركة. شاشات العمل لم تُعتمد بعد، ولم تُبنَ هنا عمداً التزاماً بالضابط C-05.</string>
+    <string name="shell_section_build">البنية التقنية</string>
+    <string name="shell_section_domains">المجالات المخطّطة</string>
+    <string name="shell_status_ready">جاهز</string>
+    <string name="shell_status_pending">قيد التصميم</string>
+    <string name="shell_build_gradle">إعدادات Gradle والاعتماديات</string>
+    <string name="shell_build_theme">الهوية البصرية والثيم</string>
+    <string name="shell_build_components">المكوّنات المشتركة</string>
+    <string name="shell_build_rtl">دعم الاتجاه العربي والأرقام</string>
+    <string name="shell_build_nav">هيكل التنقل الأساسي</string>
+
+    <!-- ===== الشاشة المؤقتة ===== -->
+    <string name="placeholder_title">شاشة قيد الاعتماد</string>
+    <string name="placeholder_message">هذه الشاشة لم تُعتمد مواصفاتها بعد، ولم يُصمَّم محتواها. ستُبنى بعد اعتماد المالك لجرد الشاشات (Q-017).</string>
+    <string name="placeholder_screen_id">المعرّف</string>
+
+    <!-- ===== المجالات الـ13 ===== -->
+    <string name="domain_dashboard">لوحة المعلومات</string>
+    <string name="domain_pos">البيع السريع</string>
+    <string name="domain_items">الأصناف والوحدات</string>
+    <string name="domain_barcode">الباركود</string>
+    <string name="domain_production">الإنتاج</string>
+    <string name="domain_warehouse">المخزن</string>
+    <string name="domain_customers">العملاء والموزّعون</string>
+    <string name="domain_invoices">الفواتير</string>
+    <string name="domain_payments">المدفوعات والديون</string>
+    <string name="domain_returns">المرتجعات</string>
+    <string name="domain_branches">كشوف الفروع</string>
+    <string name="domain_reports">التقارير والحسابات</string>
+    <string name="domain_settings">الإعدادات</string>
+
+    <!-- ===== إمكانية الوصول ===== -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_more">خيارات إضافية</string>
+    <string name="cd_search">بحث</string>
+    <string name="cd_search_clear">مسح نص البحث</string>
+    <string name="cd_domain_icon">أيقونة المجال</string>
+    <string name="cd_state_icon">أيقونة الحالة</string>
+
+</resources>

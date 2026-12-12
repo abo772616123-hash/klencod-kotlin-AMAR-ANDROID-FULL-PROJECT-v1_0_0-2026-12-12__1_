@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CMP-11 — حقل البحث الموحّد
+  ViewBinding: ViewSearchFieldBinding
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/searchFieldRoot"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/touch_target_min"
+    android:layoutDirection="rtl"
+    android:background="@drawable/bg_input_search"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/space_3"
+    android:paddingEnd="@dimen/space_1">
+
+    <ImageView
+        android:id="@+id/ivSearchIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:contentDescription="@string/cd_search"
+        android:src="@drawable/ic_search"
+        android:tint="@color/amar_text_secondary" />
+
+    <EditText
+        android:id="@+id/etSearchField"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:background="@null"
+        android:gravity="center_vertical"
+        android:hint="@string/hint_search"
+        android:imeOptions="actionSearch"
+        android:inputType="text"
+        android:maxLines="1"
+        android:paddingStart="@dimen/space_2"
+        android:paddingEnd="@dimen/space_2"
+        android:textColor="@color/amar_text_primary"
+        android:textColorHint="@color/amar_text_hint"
+        android:textSize="@dimen/text_body"
+        tools:ignore="Autofill,LabelFor" />
+
+    <ImageButton
+        android:id="@+id/btnSearchClear"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/cd_search_clear"
+        android:scaleType="centerInside"
+        android:src="@drawable/ic_close"
+        android:tint="@color/amar_text_secondary"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+</LinearLayout>

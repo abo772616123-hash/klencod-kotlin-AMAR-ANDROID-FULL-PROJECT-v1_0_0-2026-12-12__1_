@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ===========================================================================
+   هيكل تقني مؤقت — ليس شاشة معتمدة
+   الغرض الوحيد: التحقق من أن الهوية البصرية والمكوّنات المشتركة تعمل داخل Klencod،
+   وعرض حالة تجهيز المشروع. لا يحتوي أي منطق أعمال أو بيانات.
+   سيُستبدل بشاشة لوحة المعلومات المعتمدة بعد Q-017.
+   ViewBinding: FragmentShellBinding
+  ===========================================================================
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/shellRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="rtl"
+    android:background="@color/amar_background"
+    android:orientation="vertical">
+
+    <include
+        android:id="@+id/shellAppBar"
+        layout="@layout/view_app_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/app_bar_height" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/screen_horizontal_padding">
+
+            <!-- لافتة الهيكل التقني -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Amar.Card.Notice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="@dimen/space_4">
+
+                    <ImageView
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:contentDescription="@string/cd_state_icon"
+                        android:src="@drawable/ic_info"
+                        android:tint="@color/amar_secondary_dark" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:paddingStart="@dimen/space_3">
+
+                        <TextView
+                            android:id="@+id/tvShellNoticeTitle"
+                            style="@style/TextAppearance.Amar.SectionTitle"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/shell_notice_title" />
+
+                        <TextView
+                            android:id="@+id/tvShellNotice"
+                            style="@style/TextAppearance.Amar.BodySecondary"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/space_2"
+                            android:text="@string/shell_notice_body" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- قسم البنية التقنية -->
+            <TextView
+                android:id="@+id/tvShellSectionBuild"
+                style="@style/TextAppearance.Amar.SectionTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_6"
+                android:layout_marginBottom="@dimen/space_2"
+                android:text="@string/shell_section_build" />
+
+            <LinearLayout
+                android:id="@+id/llShellBuild"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <!-- قسم المجالات -->
+            <TextView
+                android:id="@+id/tvShellSectionDomains"
+                style="@style/TextAppearance.Amar.SectionTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_6"
+                android:layout_marginBottom="@dimen/space_2"
+                android:text="@string/shell_section_domains" />
+
+            <LinearLayout
+                android:id="@+id/llShellDomains"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShellRefresh"
+                style="@style/Widget.Amar.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/touch_target_min"
+                android:layout_marginTop="@dimen/space_6"
+                android:text="@string/nav_refresh"
+                app:icon="@drawable/ic_refresh"
+                app:iconGravity="textStart"
+                app:iconTint="@color/amar_primary" />
+
+            <TextView
+                android:id="@+id/tvShellVersion"
+                style="@style/TextAppearance.Amar.Caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:layout_marginBottom="@dimen/space_6"
+                android:gravity="center"
+                tools:text="AMAR 0.1.0-shell" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

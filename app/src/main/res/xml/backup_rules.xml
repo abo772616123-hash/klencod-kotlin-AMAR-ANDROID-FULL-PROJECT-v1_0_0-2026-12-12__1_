@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  قواعد النسخ الاحتياطي التلقائي (Android 11 وأدنى).
+  لا توجد بيانات مستخدم بعد — القواعد محفوظة وجاهزة للتوسعة.
+  عند إضافة قاعدة بيانات محلية، يجب استبعاد ملفات الجلسات المؤقتة هنا.
+-->
+<full-backup-content>
+    <exclude
+        domain="sharedpref"
+        path="amar_device.xml" />
+    <exclude
+        domain="database"
+        path="amar_cache.db" />
+</full-backup-content>

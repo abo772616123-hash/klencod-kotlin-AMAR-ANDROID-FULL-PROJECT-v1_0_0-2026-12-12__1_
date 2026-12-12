@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CMP-16 — بطاقة مجال / عنصر قائمة رئيسية
+  الارتفاع 96dp · أيقونة 32dp يميناً · عنوان + وصف + شارة
+  ViewBinding: ViewDomainCardBinding
+-->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/domainCardRoot"
+    style="@style/Widget.Amar.Card"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/domain_card_height"
+    android:layout_marginBottom="@dimen/space_2"
+    android:clickable="true"
+    android:focusable="true"
+    android:layoutDirection="rtl"
+    app:cardUseCompatPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/space_4"
+        android:paddingEnd="@dimen/space_4">
+
+        <ImageView
+            android:id="@+id/ivDomainIcon"
+            android:layout_width="@dimen/domain_card_icon"
+            android:layout_height="@dimen/domain_card_icon"
+            android:contentDescription="@string/cd_domain_icon"
+            android:src="@drawable/ic_store"
+            android:tint="@color/amar_primary" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/space_3"
+            android:paddingEnd="@dimen/space_3">
+
+            <TextView
+                android:id="@+id/tvDomainTitle"
+                style="@style/TextAppearance.Amar.SectionTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                tools:text="@string/domain_dashboard" />
+
+            <TextView
+                android:id="@+id/tvDomainSubtitle"
+                style="@style/TextAppearance.Amar.BodySecondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_1"
+                tools:text="@string/shell_status_pending" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDomainBadge"
+            style="@style/Widget.Amar.Badge"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/badge_height"
+            android:background="@drawable/bg_badge"
+            android:visibility="gone"
+            tools:text="12"
+            tools:visibility="visible" />
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

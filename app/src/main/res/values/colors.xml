@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ===========================================================================
+   الهوية البصرية المعتمدة — مخابز وحلويات العامر
+   المصدر: PROJECT-STATE v1.1.0 (قسم الهوية) — 🟩 معتمد من المالك
+   ممنوع تغيير القيم الستة الأساسية دون قرار موثّق.
+  ===========================================================================
+-->
+<resources>
+
+    <!-- ===== الهوية الأساسية (🟩 معتمدة) ===== -->
+    <color name="amar_primary">#795548</color>
+    <color name="amar_secondary">#D49B45</color>
+    <color name="amar_background">#F8F6F2</color>
+    <color name="amar_surface">#FFFFFF</color>
+    <color name="amar_text_primary">#2B2623</color>
+    <color name="amar_status_bar">#4E342E</color>
+
+    <!-- ===== مشتقات محسوبة من الهوية (🟦 رياضياً، بلا قرار مالك) ===== -->
+    <color name="amar_primary_dark">#4E342E</color>
+    <color name="amar_primary_light">#A1887F</color>
+    <color name="amar_secondary_dark">#B07E33</color>
+    <color name="amar_secondary_light">#E8C79A</color>
+    <color name="amar_text_on_primary">#FFFFFF</color>
+    <color name="amar_text_secondary">#6B625C</color>
+    <color name="amar_text_hint">#9C938C</color>
+    <color name="amar_divider">#E6E0D8</color>
+    <color name="amar_disabled">#C9C2BB</color>
+
+    <!--
+      ===== ألوان الحالة =====
+      🟥 تحذير: هذه القيم *مبدئية* ولم يعتمدها المالك.
+      مسجّلة في KNOWN-LIMITATIONS (KL-03) و AMAR-UNRESOLVED-SCREEN-DECISIONS (B-23).
+      تُستبدل بمجرد الاعتماد.
+    -->
+    <color name="amar_success">#2E7D32</color>
+    <color name="amar_warning">#E6A700</color>
+    <color name="amar_error">#B3261E</color>
+    <color name="amar_info">#1565C0</color>
+
+    <!-- ===== أيقونة التطبيق ===== -->
+    <color name="ic_launcher_background">#795548</color>
+
+</resources>

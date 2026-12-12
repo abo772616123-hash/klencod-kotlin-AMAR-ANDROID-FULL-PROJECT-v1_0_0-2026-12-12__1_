@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ===========================================================================
+   الثيم الأساسي — مخابز وحلويات العامر
+   Parent: Material Components (M2) — NoActionBar لأن كل شاشة تبني AppBar الخاص بها (CMP-01)
+   ملاحظة: لا يوجد ثيم Splash — ممنوع صراحةً.
+  ===========================================================================
+-->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Amar" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- اللون الأساسي -->
+        <item name="colorPrimary">@color/amar_primary</item>
+        <item name="colorPrimaryVariant">@color/amar_primary_dark</item>
+        <item name="colorOnPrimary">@color/amar_text_on_primary</item>
+
+        <!-- اللون الثانوي -->
+        <item name="colorSecondary">@color/amar_secondary</item>
+        <item name="colorSecondaryVariant">@color/amar_secondary_dark</item>
+        <item name="colorOnSecondary">@color/amar_text_primary</item>
+
+        <!-- الأسطح والخلفيات -->
+        <item name="android:colorBackground">@color/amar_background</item>
+        <item name="colorSurface">@color/amar_surface</item>
+        <item name="colorOnSurface">@color/amar_text_primary</item>
+        <item name="colorError">@color/amar_error</item>
+        <item name="colorOnError">@color/amar_text_on_primary</item>
+
+        <!-- أشرطة النظام -->
+        <item name="android:statusBarColor">@color/amar_status_bar</item>
+        <item name="android:navigationBarColor">@color/amar_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+
+        <!-- النصوص -->
+        <item name="android:textColorPrimary">@color/amar_text_primary</item>
+        <item name="android:textColorSecondary">@color/amar_text_secondary</item>
+        <item name="android:textColorHint">@color/amar_text_hint</item>
+
+        <!-- الحوارات -->
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Amar.Dialog</item>
+
+        <!-- منع الوضع الداكن التلقائي — الهوية الحالية فاتحة فقط -->
+        <item name="android:forceDarkAllowed" tools:targetApi="29">false</item>
+
+        <!-- اتجاه إجباري من اليمين لليسار مهما كانت لغة الجهاز -->
+        <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27">default</item>
+    </style>
+
+    <!-- تجاوز حوارات Material بألوان الهوية -->
+    <style name="ThemeOverlay.Amar.Dialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">@color/amar_primary</item>
+        <item name="colorSecondary">@color/amar_secondary</item>
+        <item name="colorSurface">@color/amar_surface</item>
+        <item name="android:textColorPrimary">@color/amar_text_primary</item>
+    </style>
+
+</resources>

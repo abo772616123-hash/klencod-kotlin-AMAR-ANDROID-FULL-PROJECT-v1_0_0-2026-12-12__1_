@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  قواعد استخراج البيانات (Android 12+).
+  المرجع: https://developer.android.com/about/versions/12/backup-restore
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude
+            domain="sharedpref"
+            path="amar_device.xml" />
+        <exclude
+            domain="database"
+            path="amar_cache.db" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude
+            domain="sharedpref"
+            path="amar_device.xml" />
+        <exclude
+            domain="database"
+            path="amar_cache.db" />
+    </device-transfer>
+</data-extraction-rules>
